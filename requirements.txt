@@ -1,0 +1,17 @@
+# Core MCP framework
+fastmcp>=2.14.4
+
+# MongoDB driver
+pymongo>=4.6.0
+
+# Anthropic SDK
+anthropic>=0.39.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# HTTP server used internally by FastMCP
+uvicorn>=0.24.0
+
+# ASGI framework (FastMCP dependency)
+fastapi>=0.104.0

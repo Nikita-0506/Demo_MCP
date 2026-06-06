@@ -1,0 +1,28 @@
+Add a new record
+Name: Laptop Purchase
+Department: IT
+Value: 5000
+
+Show the record with ID A1B2C3
+
+Approve the record with ID A1B2C3
+
+Reject the record with ID A1B2C3
+Reason: Budget exceeded
+
+How many records are there in the IT department?
+
+What is the total value of all records?
+
+Give me a summary of all records with their status
+
+Add a new record
+Name: Phone
+Department: Sales
+Value: 10000
+
+Add a new record
+Name: Desk
+Department: IT
+Value: -500
+
